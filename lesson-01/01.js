@@ -3,3 +3,12 @@
 
 // your code
 let sum
+sum = 0;
+let i 
+i = 1;
+
+while(i <= 20) {
+    sum = sum + i
+    i = i +1
+}
+console.log("Сумма чисел от 1 до 20 равна: " + sum)
