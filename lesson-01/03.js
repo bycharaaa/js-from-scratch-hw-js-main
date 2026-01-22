@@ -5,5 +5,18 @@
 */
 
 // your code
+
 let sum
+sum = 0;
+let i
+i = 1;
+
+while(i <= 20) {
+  if(i % 2 === 0) {
+    sum = sum + i;
+  }
+  i = i +1
+}
+
+console.log('Сумма нечётных чисел от 1 до 20 равна:', sum);
 
